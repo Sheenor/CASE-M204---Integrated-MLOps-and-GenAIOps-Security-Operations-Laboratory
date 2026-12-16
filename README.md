@@ -1,20 +1,33 @@
 # Integrated MLOps & GenAIOps Security Operations Laboratory
 
-**Course Code:** CASE-M204  
-**Institution:** International Cybersecurity and Digital Forensics Academy (ICDFA)  
-**Author / Security Analyst:** Student Analyst (`analyst`)  
-**Assessment Allocation:** 100 Marks (Course-Wide Practical Assessment)  
-**Target Environment:** Isolated Ubuntu Server 24.04 LTS (`m204-server`) via SSH Key Authentication  
-**Repository Branch:** `main`  
-**Submission Artifacts:** PDF Security Assurance Report + Private GitHub Repository  
+| Metadata Field | Project Specification Details |
+| :--- | :--- |
+| **Course Code** | CASE-M204 |
+| **Institution** | International Cybersecurity and Digital Forensics Academy (ICDFA) |
+| **Author / Analyst** | Adeshina Jimoh |
+| **Registration Number** | C11/26/CAISE/17460 |
+| **Target Environment** | Isolated Ubuntu Server 24.04 LTS (`m204-server`) via Key-Based OpenSSH |
+| **Repository Branch** | `main` |
+| **Submission Deliverables** | PDF Security Assurance Report + Private GitHub Repository |
 
+---
 
+### Assessment Modules & Evidence Structure
+
+| Module ID | Module Focus | Compulsory Operational Activities |
+| :--- | :--- | :--- |
+| **E01** | **Environment Setup & Threat Modeling** | Deploy Ubuntu VM, establish SSH key access, run baseline `self_test.py`, create 8-risk AI pipeline threat model. |
+| **E02** | **Secure Model Lifecycle & Release Gates** | Train baseline stump model, test SHA-256 integrity mismatch failure, evaluate metrics, and rehearse version rollback. |
+| **E03** | **GenAIOps Security & Observability** | Run 8-interaction GenAI benchmark (Baseline vs. Hardened), bind HTTP endpoint to `127.0.0.1:8765`, and test via SSH local port forward. |
+| **E04** | **Operations Monitoring & Incident Response** | Analyze telemetry feature shift ($\Delta \mu = +1.82$), track error rates ($4.50\%$), build incident timeline, and issue formal release governance decision. |
+
+---
 
 ## Executive Overview
 
 This repository contains the full operational codebase, synthetic datasets, configuration manifests, threat models, and security evaluation metrics for the **CASE-M204 Integrated MLOps and GenAIOps Security Operations Laboratory**.
 
-The objective of this assessment is to establish security-aware operational judgment across the AI lifecycle—from data ingestion, build integrity, and release gates to GenAI prompt/RAG vulnerability mitigation, telemetry monitoring, and incident response.
+The objective of this assessment is to establish security-aware operational judgment across the AI lifecycle from data ingestion, build integrity, and release gates to GenAI prompt/RAG vulnerability mitigation, telemetry monitoring, and incident response.
 
 ### Key Laboratory Achievements
 **Module 1 (E01):** Deployed an isolated Ubuntu Server 24.04 LTS VM, established key-based SSH remote administration (`ED25519`), and developed an 8-risk AI pipeline threat model (`threat_model.csv`).
